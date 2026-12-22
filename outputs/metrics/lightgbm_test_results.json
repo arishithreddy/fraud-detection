@@ -1,0 +1,23 @@
+{
+  "average_precision": 0.5602335851319231,
+  "roc_auc": 0.9004176647843241,
+  "fraud_prevalence": 0.03480430340592226,
+  "threshold": 0.1675019585589601,
+  "precision": 0.5995288574793876,
+  "recall": 0.495296788842037,
+  "false_positive_rate": 0.011930103628155045,
+  "alert_rate": 0.02875334439665391,
+  "alert_count": 2547,
+  "true_positives": 1527,
+  "false_positives": 1020,
+  "false_negatives": 1556,
+  "true_negatives": 84478,
+  "transaction_count": 88581,
+  "model": "selected_lightgbm",
+  "evaluation_split": "test",
+  "threshold_selected_on": "validation",
+  "target_validation_fpr": 0.01,
+  "test_fpr_within_validation_target": false,
+  "best_iteration": 3354,
+  "scores_calibrated": false
+}

@@ -1,0 +1,10 @@
+{
+  "model": "lightgbm_same_features",
+  "split": "validation",
+  "input_feature_count": 33,
+  "categorical_feature_count": 0,
+  "best_iteration": 406,
+  "average_precision": 0.4084783906378987,
+  "roc_auc": 0.8697917695884885,
+  "fraud_prevalence": 0.03434145019812375
+}

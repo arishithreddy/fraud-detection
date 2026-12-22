@@ -1,0 +1,11 @@
+{
+  "model": "focused_numeric_logistic_regression",
+  "split": "validation",
+  "input_feature_count": 33,
+  "transformed_feature_count": 44,
+  "average_precision": 0.1673806683705627,
+  "roc_auc": 0.7814031700086375,
+  "fraud_prevalence": 0.03434145019812375,
+  "converged": true,
+  "iterations": 78
+}

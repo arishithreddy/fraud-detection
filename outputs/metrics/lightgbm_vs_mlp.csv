@@ -1,0 +1,3 @@
+model,source_features,average_precision,roc_auc
+Selected LightGBM,495,0.6529857575711987,0.9234186898180919
+Full-feature embedding MLP,495,0.48944101459889455,0.8630576012714795

@@ -1,0 +1,16 @@
+feature,comparison_type,rows_checked,mismatches,max_absolute_difference
+uid_cnt_1h,exact,20000,0,0.0
+uid_cnt_24h,exact,20000,0,0.0
+uid_sum_24h,floating_point_tolerance,20000,0,0.00023437500021827873
+uid_cnt_7d,exact,20000,0,0.0
+uid_sum_7d,floating_point_tolerance,20000,0,0.00023437500021827873
+uid_amt_vs_avg_24h,floating_point_tolerance,20000,0,3.112792967385758e-06
+uid_secs_since_last,exact,20000,0,0.0
+card1_freq,exact,20000,0,0.0
+addr1_freq,exact,20000,0,0.0
+P_emaildomain_freq,exact,20000,0,0.0
+DeviceInfo_freq,exact,20000,0,0.0
+uid_freq,exact,20000,0,0.0
+uid_amt_mean,floating_point_tolerance,20000,0,6.835937483629095e-05
+uid_amt_std,floating_point_tolerance,20000,0,6.0760462474718224e-05
+amt_vs_uid_mean,floating_point_tolerance,20000,0,3.112792967385758e-06

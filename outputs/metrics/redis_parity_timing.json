@@ -1,0 +1,8 @@
+{
+  "replayed_transactions": 20000,
+  "median_request_ms": 1.8365500000072643,
+  "p95_request_ms": 2.7380149957025424,
+  "measurement_scope": "local sequential Redis feature requests including Python and network overhead",
+  "includes_model_inference": false,
+  "includes_shap": false
+}

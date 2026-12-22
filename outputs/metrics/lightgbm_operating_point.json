@@ -1,0 +1,20 @@
+{
+  "model": "selected_lightgbm",
+  "selection_split": "validation",
+  "selection_rule": "maximize_recall_subject_to_fpr_limit",
+  "target_false_positive_rate": 0.01,
+  "decision_rule": "alert_if_score_greater_than_or_equal_to_threshold",
+  "scores_calibrated": false,
+  "validation_average_precision": 0.6529857575711987,
+  "validation_roc_auc": 0.9234186898180919,
+  "threshold": 0.1675019585589601,
+  "true_positives": 1740,
+  "false_positives": 854,
+  "false_negatives": 1302,
+  "true_negatives": 84685,
+  "precision": 0.6707787201233616,
+  "recall": 0.571992110453649,
+  "false_positive_rate": 0.009983750102292521,
+  "alert_count": 2594,
+  "alert_rate": 0.029283932220227814
+}

@@ -1,0 +1,18 @@
+{
+  "selected_source": "optuna",
+  "existing_model_ap": 0.5856251183970729,
+  "best_optuna_ap": 0.6529857575711987,
+  "best_trial_number": 2,
+  "best_trial_parameters": {
+    "num_leaves": 83,
+    "min_child_samples": 124,
+    "colsample_bytree": 0.7136387385224853,
+    "subsample": 0.7550213529560301,
+    "reg_alpha": 0.0033205591037519565,
+    "reg_lambda": 0.18071456341395586
+  },
+  "selected_average_precision": 0.6529857575711987,
+  "selected_roc_auc": 0.9234186898180919,
+  "selected_best_iteration": 3354,
+  "completed_trials": 8
+}

@@ -1,0 +1,4 @@
+model,features,average_precision,roc_auc
+Logistic Regression,33,0.1673806683705627,0.7814031700086375
+LightGBM same features,33,0.4084783906378987,0.8697917695884885
+LightGBM full features,495,0.5856251183970729,0.9189612607662134

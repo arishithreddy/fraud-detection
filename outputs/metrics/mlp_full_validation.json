@@ -1,0 +1,12 @@
+{
+  "model": "full_feature_embedding_mlp",
+  "source_feature_count": 495,
+  "numeric_feature_count": 466,
+  "categorical_feature_count": 29,
+  "best_epoch": 28,
+  "epochs_run": 30,
+  "average_precision": 0.48944101459889455,
+  "roc_auc": 0.8630576012714795,
+  "positive_class_weight": 27.434310083918007,
+  "device": "cpu"
+}

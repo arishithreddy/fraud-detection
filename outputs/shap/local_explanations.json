@@ -1,0 +1,221 @@
+[
+  {
+    "example_type": "true_positive",
+    "validation_row_index": 911,
+    "actual_label": 1,
+    "model_score": 0.9999968440232312,
+    "threshold": 0.1675019585589601,
+    "alert": true,
+    "base_raw_score": -6.077076118210153,
+    "raw_score": 12.666209359990564,
+    "contribution_space": "raw_log_odds",
+    "top_features": [
+      {
+        "feature": "C1",
+        "model_input_value": 302.0,
+        "shap_raw_contribution": 2.500425628189269,
+        "direction": "raises_score"
+      },
+      {
+        "feature": "V258",
+        "model_input_value": 15.0,
+        "shap_raw_contribution": 1.9662641977940452,
+        "direction": "raises_score"
+      },
+      {
+        "feature": "V45",
+        "model_input_value": 15.0,
+        "shap_raw_contribution": 1.325556520839653,
+        "direction": "raises_score"
+      },
+      {
+        "feature": "id_31",
+        "model_input_value": 55.0,
+        "shap_raw_contribution": 0.9729594349014337,
+        "direction": "raises_score"
+      },
+      {
+        "feature": "C12",
+        "model_input_value": 131.0,
+        "shap_raw_contribution": 0.963390519306875,
+        "direction": "raises_score"
+      },
+      {
+        "feature": "C11",
+        "model_input_value": 131.0,
+        "shap_raw_contribution": 0.8949839172036612,
+        "direction": "raises_score"
+      },
+      {
+        "feature": "addr1",
+        "model_input_value": null,
+        "shap_raw_contribution": 0.6818606635311734,
+        "direction": "raises_score"
+      },
+      {
+        "feature": "C8",
+        "model_input_value": 120.0,
+        "shap_raw_contribution": 0.6146897255604127,
+        "direction": "raises_score"
+      },
+      {
+        "feature": "V189",
+        "model_input_value": 5.0,
+        "shap_raw_contribution": 0.6012241631667613,
+        "direction": "raises_score"
+      },
+      {
+        "feature": "C13",
+        "model_input_value": 17.0,
+        "shap_raw_contribution": -0.5866630609516019,
+        "direction": "lowers_score"
+      }
+    ]
+  },
+  {
+    "example_type": "false_positive",
+    "validation_row_index": 78964,
+    "actual_label": 0,
+    "model_score": 0.999854380866327,
+    "threshold": 0.1675019585589601,
+    "alert": true,
+    "base_raw_score": -6.077076118210153,
+    "raw_score": 8.834370388509699,
+    "contribution_space": "raw_log_odds",
+    "top_features": [
+      {
+        "feature": "C1",
+        "model_input_value": 41.0,
+        "shap_raw_contribution": 2.526264326471583,
+        "direction": "raises_score"
+      },
+      {
+        "feature": "V258",
+        "model_input_value": 4.0,
+        "shap_raw_contribution": 1.5657405316721797,
+        "direction": "raises_score"
+      },
+      {
+        "feature": "V45",
+        "model_input_value": 5.0,
+        "shap_raw_contribution": 0.8820829975447028,
+        "direction": "raises_score"
+      },
+      {
+        "feature": "V169",
+        "model_input_value": 4.0,
+        "shap_raw_contribution": -0.8050985536283607,
+        "direction": "lowers_score"
+      },
+      {
+        "feature": "V87",
+        "model_input_value": 4.0,
+        "shap_raw_contribution": 0.6460459908995465,
+        "direction": "raises_score"
+      },
+      {
+        "feature": "V189",
+        "model_input_value": 4.0,
+        "shap_raw_contribution": 0.594133053756154,
+        "direction": "raises_score"
+      },
+      {
+        "feature": "addr1",
+        "model_input_value": null,
+        "shap_raw_contribution": 0.5660198601970914,
+        "direction": "raises_score"
+      },
+      {
+        "feature": "C11",
+        "model_input_value": 12.0,
+        "shap_raw_contribution": 0.5538118202285847,
+        "direction": "raises_score"
+      },
+      {
+        "feature": "C10",
+        "model_input_value": 13.0,
+        "shap_raw_contribution": 0.5501744081727871,
+        "direction": "raises_score"
+      },
+      {
+        "feature": "id_31",
+        "model_input_value": 55.0,
+        "shap_raw_contribution": 0.5295446698833628,
+        "direction": "raises_score"
+      }
+    ]
+  },
+  {
+    "example_type": "false_negative",
+    "validation_row_index": 60669,
+    "actual_label": 1,
+    "model_score": 0.16692920557833718,
+    "threshold": 0.1675019585589601,
+    "alert": false,
+    "base_raw_score": -6.077076118210153,
+    "raw_score": -1.6075488220113097,
+    "contribution_space": "raw_log_odds",
+    "top_features": [
+      {
+        "feature": "C13",
+        "model_input_value": 238.0,
+        "shap_raw_contribution": -1.4147458032415194,
+        "direction": "lowers_score"
+      },
+      {
+        "feature": "C1",
+        "model_input_value": 208.0,
+        "shap_raw_contribution": 1.2113163523647332,
+        "direction": "raises_score"
+      },
+      {
+        "feature": "C14",
+        "model_input_value": 103.0,
+        "shap_raw_contribution": -0.7748648725334789,
+        "direction": "lowers_score"
+      },
+      {
+        "feature": "C11",
+        "model_input_value": 187.0,
+        "shap_raw_contribution": 0.712340900958574,
+        "direction": "raises_score"
+      },
+      {
+        "feature": "C2",
+        "model_input_value": 196.0,
+        "shap_raw_contribution": 0.7053036867507155,
+        "direction": "raises_score"
+      },
+      {
+        "feature": "TransactionAmt",
+        "model_input_value": 311.95001220703125,
+        "shap_raw_contribution": 0.6534610660622489,
+        "direction": "raises_score"
+      },
+      {
+        "feature": "P_emaildomain",
+        "model_input_value": 0.0,
+        "shap_raw_contribution": 0.5769791103052779,
+        "direction": "raises_score"
+      },
+      {
+        "feature": "card6",
+        "model_input_value": 2.0,
+        "shap_raw_contribution": 0.47833924765033253,
+        "direction": "raises_score"
+      },
+      {
+        "feature": "card5",
+        "model_input_value": 102.0,
+        "shap_raw_contribution": -0.26894449062926484,
+        "direction": "lowers_score"
+      },
+      {
+        "feature": "amt_log",
+        "model_input_value": 5.7460432052612305,
+        "shap_raw_contribution": 0.24647663558521907,
+        "direction": "raises_score"
+      }
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "transactions": 100,
+  "prediction_parity_passed": true,
+  "client_median_ms": 457.40680000017164,
+  "client_p95_ms": 615.038460008509,
+  "warm_requests_excluded": 5,
+  "warm_client_median_ms": 454.7028000088176,
+  "warm_client_p95_ms": 599.7076399915386,
+  "server_median_ms": 453.2986000049277,
+  "server_p95_ms": 610.0673350032594,
+  "includes_shap": false,
+  "concurrent_requests": 1,
+  "measurement_scope": "local sequential HTTP replay"
+}
